@@ -1,0 +1,128 @@
+{
+  "development_only": true,
+  "training_sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa",
+  "versions": {
+    "numpy": "2.3.2",
+    "pandas": "2.3.1",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.7.1",
+    "xgboost": "3.1.3"
+  },
+  "seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "counts": {
+    "42": {
+      "held_out_timing+volume": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5881
+      },
+      "held_out_timing+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      },
+      "held_out_volume+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      }
+    },
+    "123": {
+      "held_out_timing+volume": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5881
+      },
+      "held_out_timing+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      },
+      "held_out_volume+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      }
+    },
+    "2026": {
+      "held_out_timing+volume": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5881
+      },
+      "held_out_timing+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      },
+      "held_out_volume+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      }
+    },
+    "31415": {
+      "held_out_timing+volume": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5881
+      },
+      "held_out_timing+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      },
+      "held_out_volume+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      }
+    },
+    "27182": {
+      "held_out_timing+volume": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5881
+      },
+      "held_out_timing+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      },
+      "held_out_volume+tcp": {
+        "double_mask_rows": 17641,
+        "reassigned_rows": 5880
+      }
+    }
+  },
+  "split_hashes": {
+    "42": {
+      "fit": "694f2d038021bc26ac96fb9cb8e30766ed99d80d6db2613f2eeb9bf32ffef888",
+      "cal": "ba2febbf1423c930950f14124401293884d30ee8451dec264df8149d3b077bca",
+      "development": "2abce9927303ccefff4d7ffba83b89a91548b823acb9ea6db2e8321d69a081bc",
+      "augmentation": "b69a42a53f4945dc6e9f5ec369908ecd3a4c5c0cc6bce8124f0bf56bc07bf705"
+    },
+    "123": {
+      "fit": "686c886e2abba77fd776b1c9fac71cdfae2fcec508be5b543fd42323e1a9ddbd",
+      "cal": "1659f82b6d4fd11748121045b5baa78ec812b9e7535b76544ddcda1a46dd3816",
+      "development": "103f0958081c8eefc9b5d12903dcc21f125b50ccc7ae2e7eeabd779758447982",
+      "augmentation": "2cf0eb5d5b1217c8cb0e44b2aa1d0a2141bd9e8d34c32bc001f1a29ea0e390e6"
+    },
+    "2026": {
+      "fit": "8ca1497c82aa54f24b4bf4dcceadb9d4852f22f7570de47f69172a8c7c0d845a",
+      "cal": "8ae1d02795a731112c722e91b56d4c2926548fa95c831810a78f469436a99824",
+      "development": "8af34508c88d666af41c334a1d2f909eeeb1891ee7411144ae73d48ec605efa6",
+      "augmentation": "5a54adf77cbb806c4c97cd47896675bcba59502df4a730a63f758f59678edf2f"
+    },
+    "31415": {
+      "fit": "f6659336d579e35c404feb81db0f44e321fb2f38640bac58f61597cd0efee2af",
+      "cal": "6d8db286d478751e237058bb2e96b4f26437061fd228b766406e6965bc8d48bc",
+      "development": "4c8192915fe653ffef18e2b504cff4ed845796b669e4f088399b55c792126284",
+      "augmentation": "ca702f221b44842b611c884da38d5b78cf634c89f14fa53bb8276c991f2bc140"
+    },
+    "27182": {
+      "fit": "48a314d00e909e284cb4266520127bf669f804f7b7e3c18945e243292384a5d6",
+      "cal": "d58ef280c35ed254cbb56c4fbaedefbfe965939308e5b3a2b101bbc523d74ebc",
+      "development": "2421d8b96bb797c712b0364fcf783c1534c99feea3caaf3bb8bb0521b64941d6",
+      "augmentation": "8340cd20d96d680ac3da9f6cb40252ab96c82ccf4eb3b74d11bdf5cb6351ba5f"
+    }
+  },
+  "models_fitted": 25,
+  "conditions_per_model": 7,
+  "trees": 250,
+  "jobs": 4,
+  "augmentation_fraction": 0.5,
+  "calibration_target_fpr": 0.01
+}

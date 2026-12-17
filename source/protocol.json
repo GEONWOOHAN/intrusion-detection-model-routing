@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "routing": [
+    "masked_default",
+    "nested_volume"
+  ],
+  "calibration": [
+    "pooled",
+    "per_group"
+  ],
+  "primary": [
+    "nested_volume",
+    "per_group"
+  ],
+  "selection": "On development at natural service mix, minimize target exceedance count then maximize minimum condition-average recall.",
+  "target_fpr": 0.005,
+  "delta": 0.05,
+  "service_group": [
+    "dns",
+    "http"
+  ],
+  "test": "All 82,332 rows of the released test partition, evaluated once in one batch. Complete input and each of the three single and three pair outages. No reweighting. Strict score > cutoff. Report mean across five frozen fit/calibration splits, per-condition counts and exceedances."
+}
